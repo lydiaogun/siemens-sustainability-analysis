@@ -1,0 +1,101 @@
+respondent_id,accommodation,year,distance_km,cares_sustainability,takes_action,commute_method,recycles_regularly,energy_conscious
+1,Off-campus alone,1,5,Yes,Yes,Car,No,Yes
+2,On-campus,4,10,No,No,Bus,No,No
+3,On-campus,4,5,No,,Bike,No,No
+4,At home,2,0,Yes,No,Train,No,No
+5,Off-campus alone,3,0,Yes,No,Walk,No,No
+6,On-campus,3,5,Yes,Yes,Bike,Yes,Yes
+7,On-campus,3,0,Yes,No,Walk,Yes,Yes
+8,Off-campus alone,4,5,No,No,Bike,Yes,Yes
+9,On-campus,4,15,Yes,Yes,Walk,No,No
+10,On-campus,4,5,No,Yes,Walk,No,No
+11,Off-campus shared,1,2,Yes,Yes,Walk,,Yes
+12,Off-campus alone,2,5,No,No,Bus,Yes,No
+13,Off-campus alone,4,5,No,No,Bus,Yes,No
+14,On-campus,2,5,Yes,No,Bus,Yes,Yes
+15,Off-campus alone,2,15,Yes,No,Train,,Yes
+16,On-campus,3,2,Yes,No,Bike,No,Yes
+17,Off-campus shared,1,15,Yes,No,Walk,Yes,Yes
+18,Off-campus alone,4,15,Yes,Yes,Car,Yes,Yes
+19,Off-campus alone,3,0,Yes,No,Walk,No,Yes
+20,Off-campus alone,3,0,Yes,No,Train,Yes,Yes
+21,Off-campus alone,4,0,Yes,,Walk,No,Yes
+22,Off-campus shared,2,0,Yes,No,Train,No,No
+23,On-campus,3,0,Yes,No,Walk,Yes,Yes
+24,Off-campus shared,2,5,Yes,Yes,Car,No,No
+25,Off-campus shared,1,0,Yes,Yes,Bus,No,No
+26,On-campus,2,2,No,No,Train,No,No
+27,At home,1,10,Yes,No,Walk,Yes,Yes
+28,Off-campus shared,2,0,Yes,No,Bus,No,Yes
+29,At home,3,10,Yes,Yes,Train,Yes,No
+30,Off-campus alone,3,2,Yes,No,Bus,Yes,No
+31,Off-campus alone,1,0,Yes,No,Bus,Yes,No
+32,Off-campus shared,4,5,Yes,Yes,Bus,No,Yes
+33,Off-campus shared,1,5,Yes,Yes,Bike,Yes,Yes
+34,Off-campus shared,1,10,No,,Bus,Yes,No
+35,On-campus,2,10,No,No,Bus,No,No
+36,Off-campus alone,2,10,No,No,Train,Yes,No
+37,Off-campus shared,1,2,Yes,No,Walk,Yes,No
+38,On-campus,3,0,Yes,No,Walk,Yes,Yes
+39,Off-campus alone,2,10,No,No,Train,Yes,No
+40,On-campus,4,10,Yes,No,Car,Yes,Yes
+41,At home,2,15,Yes,No,Bike,Yes,Yes
+42,At home,2,2,Yes,Yes,Bus,No,No
+43,At home,4,2,Yes,No,Walk,Yes,No
+44,Off-campus shared,1,10,No,No,Walk,Yes,Yes
+45,On-campus,4,2,Yes,Yes,Bike,No,Yes
+46,At home,1,15,Yes,Yes,Bike,Yes,No
+47,Off-campus shared,1,10,Yes,No,Bus,No,Yes
+48,At home,1,2,Yes,No,Walk,Yes,No
+49,At home,4,10,Yes,Yes,Train,Yes,Yes
+50,At home,1,10,Yes,Yes,Train,Yes,No
+51,Off-campus shared,3,0,No,No,Bus,Yes,No
+52,Off-campus shared,4,15,No,No,Bus,Yes,Yes
+53,At home,3,5,No,No,Bike,Yes,Yes
+54,Off-campus shared,1,10,No,No,Car,Yes,Yes
+55,On-campus,2,2,Yes,No,Bus,Yes,Yes
+56,Off-campus shared,1,10,No,No,Walk,Yes,No
+57,At home,3,2,Yes,No,Train,Yes,Yes
+58,Off-campus alone,3,0,Yes,No,Car,Yes,No
+59,Off-campus shared,4,15,Yes,Yes,Train,No,Yes
+60,On-campus,2,0,Yes,,Bus,No,No
+61,Off-campus alone,4,2,Yes,,Bus,Yes,No
+62,At home,3,15,Yes,No,Bike,No,No
+63,On-campus,1,15,No,No,Train,No,No
+64,Off-campus shared,2,5,Yes,No,Car,Yes,No
+65,At home,1,5,Yes,Yes,Walk,No,Yes
+66,Off-campus alone,1,2,Yes,No,Walk,No,No
+67,Off-campus alone,2,2,Yes,No,Bike,Yes,No
+68,Off-campus alone,4,2,No,No,Car,Yes,No
+69,Off-campus shared,1,5,Yes,,Train,No,Yes
+70,Off-campus shared,3,10,No,No,Walk,No,No
+71,Off-campus alone,1,10,No,No,Bus,Yes,No
+72,Off-campus alone,2,10,Yes,Yes,Bike,Yes,Yes
+73,At home,2,0,Yes,No,Train,Yes,Yes
+74,At home,2,5,No,No,Car,Yes,No
+75,Off-campus shared,4,0,No,No,Car,No,No
+76,Off-campus shared,1,5,No,No,Bike,Yes,No
+77,Off-campus alone,4,2,No,No,Bike,Yes,Yes
+78,Off-campus alone,4,10,Yes,No,Walk,,No
+79,Off-campus alone,2,2,Yes,No,Walk,Yes,Yes
+80,Off-campus alone,2,0,Yes,Yes,Car,Yes,Yes
+81,At home,4,0,No,No,Car,No,Yes
+82,Off-campus shared,1,10,Yes,Yes,Train,No,No
+83,Off-campus shared,3,5,Yes,No,Train,No,No
+84,On-campus,4,0,Yes,No,Bus,No,No
+85,Off-campus shared,1,0,Yes,Yes,Car,Yes,Yes
+86,On-campus,2,10,Yes,No,Train,Yes,No
+87,Off-campus shared,2,0,No,No,Car,No,Yes
+88,Off-campus shared,1,10,Yes,No,Walk,Yes,No
+89,Off-campus shared,3,10,No,No,Bike,Yes,No
+90,Off-campus shared,2,0,Yes,Yes,Walk,Yes,Yes
+91,On-campus,2,0,Yes,Yes,Train,Yes,No
+92,On-campus,2,15,No,No,Bus,Yes,Yes
+93,Off-campus alone,1,2,No,,Walk,Yes,No
+94,Off-campus shared,4,2,Yes,No,Bus,Yes,No
+95,On-campus,2,10,No,No,Bus,Yes,Yes
+96,Off-campus shared,4,15,Yes,No,Bike,No,No
+97,Off-campus alone,3,15,Yes,No,Walk,No,Yes
+98,On-campus,2,10,Yes,No,Bus,No,No
+99,Off-campus alone,2,2,Yes,,Bus,No,No
+100,On-campus,3,0,Yes,No,Car,Yes,No
